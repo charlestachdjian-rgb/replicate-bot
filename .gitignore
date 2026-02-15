@@ -1,6 +1,9 @@
 .env
 *.jsonl
 *_trial_summary.json
+# Allow committed sample 1-hour trial (baguette)
+!trial_data/baguette_trial_trades.jsonl
+!trial_data/baguette_trial_summary.json
 __pycache__/
 .venv/
 venv/
